@@ -1,0 +1,14 @@
+node_modules/
+.antigravity/
+build/
+dist/
+dist-server/
+*.exe
+desktop/*.ico
+coverage/
+_qa_renders/*
+!_qa_renders/PROGRESO_ESPECIES.json
+.DS_Store
+*.log
+.env*
+!.env.example
